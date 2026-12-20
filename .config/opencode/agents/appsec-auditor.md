@@ -1,7 +1,6 @@
 ---
 description: Application Security source code auditor
 mode: primary
-model: aitunnel/deepseek-v4.1-flash
 permissions:
   - action: "*"
     resource: "*"

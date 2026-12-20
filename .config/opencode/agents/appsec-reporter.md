@@ -1,7 +1,6 @@
 ---
 description: Generates and saves AppSec audit reports
 mode: subagent
-model: aitunnel/deepseek-v4.1-flash
 permissions:
   - action: "*"
     resource: "*"

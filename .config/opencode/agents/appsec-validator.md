@@ -1,7 +1,6 @@
 ---
 description: Independently validates AppSec findings
 mode: subagent
-model: aitunnel/deepseek-v4.1-flash
 permissions:
   - action: "*"
     resource: "*"
